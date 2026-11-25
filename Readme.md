@@ -4,7 +4,7 @@
   I'm <code>Mrinmoy Deka</code>
 </h1>
 
-<a href="https://github.com/mrinmoy-hex">
+<a href="https://github.com/nul7aire">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=1200&color=3FB27F&vCenter=true&repeat=true&width=500&height=45&lines=%3E+systems+programming;%3E+operating+systems;%3E+machine+learning" alt="Systems programming, operating systems, machine learning" />
 </a>
 
@@ -63,9 +63,9 @@ I learn by building things, reading other people's code, and breaking Linux (and
 
 ## `// activity.log`
 
-![GitHub stats](https://github-readme-stats.shion.dev/api?username=mrinmoy-hex&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=mrinmoy-hex&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact&hide=css,html)
-![Contribution streak](https://streak-stats.demolab.com/?user=mrinmoy-hex&theme=tokyonight&hide_border=false)<br/>
+![GitHub stats](https://github-readme-stats.shion.dev/api?username=nul7aire&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=nul7aire&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact&hide=css,html)
+![Contribution streak](https://streak-stats.demolab.com/?user=nul7aire&theme=tokyonight&hide_border=false)<br/>
 
 ---
 
