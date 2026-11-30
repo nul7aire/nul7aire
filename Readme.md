@@ -14,14 +14,7 @@
 
 I like understanding how computers work below the abstractions: systems programming and operating systems. I'm also learning machine learning.
 
-I learn by building things, reading other people's code, and breaking Linux (and occasionally introducing new `bugs` :|.
-
-**Areas of interest**
-
-- Systems programming and operating systems
-- Networking
-- Machine learning and deep learning
-- Linux and developer tooling
+I learn by building things, reading other people's code, and breaking stuff... (and occasionally introducing new `bugs` :|.
 
 ---
 
