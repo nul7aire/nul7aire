@@ -50,8 +50,8 @@ I learn by building things, reading other people's code, and breaking stuff... (
 
 ## `// activity.log`
 
-![GitHub stats](https://github-readme-stats.shion.dev/api?username=nul7aire&bg_color=090d0b&title_color=00ff66&text_color=d8e2dc&icon_color=00ff66&ring_color=00ff66&border_color=1f3d2b&rank_icon=github&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=nul7aire&bg_color=090d0b&title_color=00ff66&text_color=d8e2dc&border_color=1f3d2b&hide_border=false&include_all_commits=true&count_private=true&layout=compact&hide=css,html)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=nul7aire&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=nul7aire&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark)
+[![Language Stats](https://github-stats-extended.vercel.app/api/top-langs?username=nul7aire&layout=compact&langs_count=8&theme=dark_github&hide=css,html)](https://github-stats-extended.vercel.app/api/top-langs?username=nul7aire&layout=compact&langs_count=8&theme=dark_github)
 ![Contribution streak](https://streak-stats.demolab.com/?user=nul7aire&background=090d0b&border=1f3d2b&stroke=1f3d2b&ring=00ff66&fire=00ff66&currStreakNum=ffffff&sideNums=d8e2dc&currStreakLabel=00ff66&sideLabels=9fb3a8&dates=84998e&hide_border=false)<br/>
 
 ---
